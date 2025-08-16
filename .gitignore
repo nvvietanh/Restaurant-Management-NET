@@ -1,0 +1,111 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.swp
+*.swo
+*.tmp
+
+# IDEs / Editors
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.opendb
+*.VC.db
+_ReSharper*/
+*.DotSettings.user
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Build outputs
+bin/
+obj/
+out/
+artifacts/
+[Bb]uild/
+[Ll]og/
+[Ll]ogs/
+*.log
+*.tlog
+
+# .NET / NuGet
+project.lock.json
+project.fragment.lock.json
+.nuget/
+packages/
+*.nupkg
+*.snupkg
+*.nuget.props
+*.nuget.targets
+
+# Tests & coverage
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+.coverage
+.coveragexml
+
+# Publish output
+publish/
+
+# ASP.NET / IIS
+App_Data/
+aspnet_client/
+Generated_Code/
+wwwroot/dist/
+wwwroot/**/*.map
+
+# Secrets & local config
+appsettings.*.local.json
+secrets.json
+.env
+.env.*.local
+
+# Local databases
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# Node/SPA (if using ClientApp or frontend assets)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+ClientApp/node_modules/
+ClientApp/build/
+ClientApp/dist/
+
+# Azure publish profiles (keep .pubxml, ignore user-specific)
+PublishProfiles/*.pubxml.user
+
+# Docker (optional)
+.docker/
+**/.dockerignore
+# docker-compose.override.yml  # uncomment to ignore local overrides
+
+# appsettings.json
+**/appsettings.json
+
+# Other
+drafts/*
+
+# env
+**/.env
+**/.env.local
+.env

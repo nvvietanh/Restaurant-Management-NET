@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "RestaurantDb": "Server=.\\SQLEXPRESS;Database=<db_name>;Trusted_Connection=True;TrustServerCertificate=True"
+  }
+}
