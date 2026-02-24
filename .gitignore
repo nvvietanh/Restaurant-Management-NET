@@ -1,0 +1,62 @@
+# Visual Studio / .NET artifacts
+.vs/
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+Debug/
+Release/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# User-specific files
+*.csproj.user
+*.vcxproj.user
+*.DotSettings.user
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Deployment/publish folders
+publish/
+wwwroot/publish/
+
+# Secret/local settings
+secrets.json
+appsettings.*.Local.json
+
+# Ignore packages and temporary files
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+
+docs/
+
+TemplateEngineHost/
+
+*/**.tmp
